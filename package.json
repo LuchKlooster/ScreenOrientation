@@ -1,0 +1,30 @@
+{
+    "name": "screen-orientation-widget",
+    "widgetName": "ScreenOrientation",
+    "version": "1.0.0",
+    "description": "Shows content only in the required screen orientation; shows a rotate prompt otherwise",
+    "copyright": "© 2024. All rights reserved.",
+    "license": "Apache-2.0",
+    "packagePath": "conventsystems",
+    "repository": {
+        "type": "git",
+        "url": ""
+    },
+    "config": {
+        "packagePath": "conventsystems"
+    },
+    "scripts": {
+        "build": "pluggable-widgets-tools build:web",
+        "release": "pluggable-widgets-tools release:web",
+        "lint": "pluggable-widgets-tools lint",
+        "test": "pluggable-widgets-tools test",
+        "start": "pluggable-widgets-tools start:web"
+    },
+    "devDependencies": {
+        "@mendix/pluggable-widgets-tools": "^9.24.0"
+    },
+    "peerDependencies": {
+        "react": "~17.0.2",
+        "react-dom": "~17.0.2"
+    }
+}

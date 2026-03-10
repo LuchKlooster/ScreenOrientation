@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widget id="conventsystems.screenorientation.ScreenOrientation" pluginWidget="true" needsEntityContext="false" offlineCapable="true"
+        supportedPlatform="Web"
+        xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>Screen Orientation</name>
+    <description>Shows content only in the required screen orientation; shows a rotate prompt otherwise</description>
+    <studioProCategory>Display</studioProCategory>
+    <properties>
+
+        <propertyGroup caption="Content">
+            <property key="content" type="widgets" required="true">
+                <caption>Content</caption>
+                <description>Shown when the device is in the required orientation</description>
+            </property>
+        </propertyGroup>
+
+        <propertyGroup caption="Orientation">
+            <property key="requiredOrientation" type="enumeration" defaultValue="landscape">
+                <caption>Required orientation</caption>
+                <description>The orientation in which the content is shown</description>
+                <enumerationValues>
+                    <enumerationValue key="landscape">Landscape</enumerationValue>
+                    <enumerationValue key="portrait">Portrait</enumerationValue>
+                </enumerationValues>
+            </property>
+        </propertyGroup>
+
+        <propertyGroup caption="Device">
+            <property key="applyTo" type="enumeration" defaultValue="smartphones">
+                <caption>Apply to</caption>
+                <description>Which device types trigger the orientation check. Other device types always show the content.</description>
+                <enumerationValues>
+                    <enumerationValue key="all">All devices</enumerationValue>
+                    <enumerationValue key="smartphones">Smartphones only</enumerationValue>
+                    <enumerationValue key="tablets">Tablets only</enumerationValue>
+                </enumerationValues>
+            </property>
+            <property key="phoneBreakpoint" type="integer" defaultValue="600">
+                <caption>Phone breakpoint (px)</caption>
+                <description>Screens with a minimum dimension below this value (CSS pixels) are treated as smartphones. Default 600 covers most phones.</description>
+            </property>
+        </propertyGroup>
+
+        <propertyGroup caption="Rotate message">
+            <property key="rotateMessage" type="string" required="false" defaultValue="Please rotate your device">
+                <caption>Message</caption>
+                <description>Text shown when the device is in the wrong orientation</description>
+            </property>
+            <property key="showRotateIcon" type="boolean" defaultValue="true">
+                <caption>Show rotate icon</caption>
+                <description>Show an animated phone rotation icon above the message</description>
+            </property>
+        </propertyGroup>
+
+    </properties>
+</widget>
